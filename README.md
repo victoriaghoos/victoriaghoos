@@ -46,6 +46,7 @@ I'm **Victoria** from Belgium, a passionate software engineer with a love for cl
 -   **Personal Website**: Interactive 3D portfolio built with **React.js** and **Three.js**
       *   🔗 Check it out: [victoriaghoos.com](https://victoriaghoos.com)
 -   **Client Website**: Personal website for a Japanese consultant using **Astro**, **React**, **Sanity CMS**, and **i18n** for Japanese and English
+      *   🔗 Check it out: [hikari-soma.com](https://hikari-soma.com)
 -   **In Progress: Yorimichi**: Scenic route optimization engine using **Python**, **PostGIS**, **FastAPI**, **OSMnx**, **NetworkX**
   
 ---
