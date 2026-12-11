@@ -24,29 +24,17 @@
   <img src="./assets/projects/vanden-broele.svg" width="49%" alt="Vanden Broele internship" />
 </p>
 
-<p align="center">
-  <img src="./assets/projects/paas.svg" width="49%" alt="Netlify-style PaaS" />
-  <img src="./assets/projects/howestprime.svg" width="49%" alt="HowestPrime" />
-</p>
-
 ### Tech stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=cs,dotnet,py,ts,js,react,threejs,vue,astro,fastapi,postgres,docker,kubernetes,terraform,git" />
+  <img src="https://skillicons.dev/icons?i=cs,dotnet,ts,py,react,threejs,vue,postgres,docker,kubernetes" />
 </p>
 
 ### Currently
 
-<img align="right" width="170" src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExZml1d2loNTNyMHZvZHdtcmg3M3ZnYW1panh3aTd0cGh0OHAyNzZoMyZlcD12MV9pbnRlcm5hbF9nZl9fYnlfaWQmY3Q9Zw/7NoNw4pMNTvgc/giphy.gif" alt="Cat with coffee">
-
 - Learning **Svelte** for my upcoming internship at DLC
-- Building a **Netlify-style PaaS** with my team (Software Engineering Project)
-- Improving **Yorimichi**, my scenic route engine
+- Building a **Netlify-style PaaS** with my team as my bachelor thesis project
 - Studying **Japanese**
-- Usually found with coffee
-
-<br clear="right"/>
-<br/>
 
 <p align="center">
   <img src="./assets/footer.svg" width="100%" alt="Thanks for stopping by" />
