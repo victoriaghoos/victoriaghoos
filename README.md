@@ -3,38 +3,36 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/victoriaghoos"><img src="https://img.shields.io/badge/LinkedIn-1a1445?style=for-the-badge&logo=linkedin&logoColor=c9c3ea" alt="LinkedIn"></a>
-  <a href="https://victoriaghoos.com"><img src="https://img.shields.io/badge/Website-1a1445?style=for-the-badge&logo=googlechrome&logoColor=c9c3ea" alt="Website"></a>
-  <a href="mailto:ghoosvictoria@gmail.com"><img src="https://img.shields.io/badge/Email-1a1445?style=for-the-badge&logo=gmail&logoColor=c9c3ea" alt="Email"></a>
+  <a href="https://www.linkedin.com/in/victoriaghoos"><img src="https://custom-icon-badges.demolab.com/badge/LinkedIn-6D28D9?style=for-the-badge&logo=linkedin-white&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://victoriaghoos.com"><img src="https://img.shields.io/badge/%F0%9F%8C%B8%20Website-3B82F6?style=for-the-badge" alt="Website"></a>
+  <a href="mailto:ghoosvictoria@gmail.com"><img src="https://img.shields.io/badge/Email-A855F7?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
+
+### About
+
+Full stack software engineer in the final year of Applied Computer Science (Software Engineering) at Howest. I build interactive 3D frontends and backends with a clean architecture. Internship at DLC from February 2027, available from July 2027.
 
 <p align="center">
   <img src="./assets/journey.svg" width="100%" alt="Focus and journey" />
 </p>
 
-### Featured projects
+### Projects
 
-<p align="center">
-  <a href="https://github.com/victoriaghoos/yorimichi"><img src="./assets/projects/yorimichi.svg" width="49%" alt="Yorimichi" /></a>
-  <a href="https://victoriaghoos.com"><img src="./assets/projects/portfolio.svg" width="49%" alt="victoriaghoos.com" /></a>
-</p>
+**[Yorimichi](https://github.com/victoriaghoos/yorimichi)** — scenic route engine with a custom A\* over 20.5M graph nodes, hexagonal architecture<br>
+<sub>Python · FastAPI · PostGIS · OSMnx</sub>
 
-<p align="center">
-  <a href="https://hikari-soma.com"><img src="./assets/projects/hikari-soma.svg" width="49%" alt="hikari-soma.com" /></a>
-  <img src="./assets/projects/vanden-broele.svg" width="49%" alt="Vanden Broele internship" />
-</p>
+**[victoriaghoos.com](https://victoriaghoos.com)** — interactive 3D portfolio; cold start from 30–60 s down to 437 ms<br>
+<sub>React · React Three Fiber · Vite</sub>
 
-### Tech stack
+**[hikari-soma.com](https://hikari-soma.com)** — bilingual EN/JA production site for a Waseda University researcher<br>
+<sub>Astro · React · Sanity</sub>
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=cs,dotnet,ts,py,react,threejs,vue,postgres,docker,kubernetes" />
-</p>
+**Vanden Broele** (internship, 2025) — multi-tenant OpenSearch document search replacing legacy SQL search<br>
+<sub>.NET 9 · Vue 3 · OpenSearch · Docker</sub>
 
-### Currently
+### Now
 
-- Learning **Svelte** for my upcoming internship at DLC
-- Building a **Netlify-style PaaS** with my team as my bachelor thesis project
-- Studying **Japanese**
+Learning Svelte for my internship at DLC · Building a Netlify-style PaaS as my bachelor thesis project · Studying Japanese
 
 <p align="center">
   <img src="./assets/footer.svg" width="100%" alt="Thanks for stopping by" />
