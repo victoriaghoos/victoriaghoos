@@ -1,54 +1,46 @@
 <p align="center">
-  <img src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExZml1d2loNTNyMHZvZHdtcmg3M3ZnYW1panh3aTd0cGh0OHAyNzZoMyZlcD12MV9pbnRlcm5hbF9nZl9fYnlfaWQmY3Q9Zw/7NoNw4pMNTvgc/giphy.gif" alt="Cat with coffee" width="200">
+  <img src="./assets/hero.svg" width="100%" alt="Victoria Ghoos — Full stack software engineer" />
 </p>
+
 <p align="center">
-  <a href="https://www.linkedin.com/in/victoriaghoos" target="_blank">
-    <img src="https://custom-icon-badges.demolab.com/badge/LinkedIn-AEE8F5?style=for-the-badge&logo=linkedin-white&logoColor=white" alt="LinkedIn">
-  </a>
-  <a href="https://victoriaghoos.com" target="_blank">
-    <img src="https://img.shields.io/badge/%F0%9F%8C%B8%20WEBSITE-FFC0CB?style=for-the-badge" alt="Website">
-  </a>
-  <a href="mailto:ghoosvictoria@gmail.com">
-    <img src="https://img.shields.io/badge/Email-DDA0DD?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"> 
-  </a>
+  <a href="https://www.linkedin.com/in/victoriaghoos"><img src="https://img.shields.io/badge/LinkedIn-1a1445?style=for-the-badge&logo=linkedin&logoColor=c9c3ea" alt="LinkedIn"></a>
+  <a href="https://victoriaghoos.com"><img src="https://img.shields.io/badge/Website-1a1445?style=for-the-badge&logo=googlechrome&logoColor=c9c3ea" alt="Website"></a>
+  <a href="mailto:ghoosvictoria@gmail.com"><img src="https://img.shields.io/badge/Email-1a1445?style=for-the-badge&logo=gmail&logoColor=c9c3ea" alt="Email"></a>
 </p>
 
-<h1 align="center">Hey there! 👋</h1>
-
-### 🧑‍💻 About Me
-I'm **Victoria** from Belgium, a passionate software engineer with a love for clean code, creative solutions, and good coffee. ☕
--   🎓 Successfully completed an **Associate's in Programming** at Howest with **High Distinction** (2023-2025).
--   📚 Currently pursuing a **Bachelor of CS in Software Engineering** at Howest Bruges, passed 2nd semester, starting **3rd semester of 4** in September (1 year left).
-
-### 🛠 Tech stack
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=cs,py,js,ts,react,threejs,astro,vue,postgres,docker,kubernetes,terraform,git" />
+  <img src="./assets/journey.svg" width="100%" alt="Focus and journey" />
 </p>
-  
-### ✅ What I Learned This Past Year
--   **Software Architecture**: Hexagonal Architecture & Ports and Adapters
--   **System Architecture**: Infrastructure with Terraform & Kubernetes
--   **Operating Systems**: Virtual machines and OS fundamentals
--   **Applied AI**: Prompt engineering
--   **Web Dev Essentials**: PHP & Laravel
 
-### 🌱 What I'm Currently Learning
-- **PostGIS & Spatial Queries**: Geographic data for my upcoming project, Yorimichi
-- **OSMnx & NetworkX**: Street network graphs and pathfinding
-- **FastAPI**: Building the API layer for Yorimichi
-- **Astro**: Modern static sites and content-focused web development
+### Featured projects
 
-### 💻 Projects & Experience
--   **HowestPrime**: Combined Software Architecture and System Architecture into a months-long project with **C#**, **Typescript**, **Terraform**, **Kubernetes**, **Docker**
--   **International Project**: Smart car race using **Raspberry Pi**
--   **School Projects**: CRUD applications using **C#**, **HTML**, **CSS**, **JavaScript**, and **Docker**
--   **Internship**: Three-month internship with **OpenSearch**, **C#**, **Vue.js**, and **Docker** at [Vandenbroele](https://www.vandenbroele.be)
--   **Personal Website**: Interactive 3D portfolio built with **React.js** and **Three.js**
-      *   🔗 Check it out: [victoriaghoos.com](https://victoriaghoos.com)
--   **Client Website**: Personal website for a Japanese consultant using **Astro**, **React**, **Sanity CMS**, and **i18n** for Japanese and English
-      *   🔗 Check it out: [hikari-soma.com](https://hikari-soma.com)
--   **In Progress: Yorimichi**: Scenic route optimization engine using **Python**, **PostGIS**, **FastAPI**, **OSMnx**, **NetworkX**
-  
----
+| Project                                                     | What                                                                                | Stack                                 |
+| ----------------------------------------------------------- | ----------------------------------------------------------------------------------- | ------------------------------------- |
+| **[Yorimichi](https://github.com/victoriaghoos/yorimichi)** | Scenic route engine with a custom A\* over ~20M graph nodes, hexagonal architecture | Python, FastAPI, PostGIS, OSMnx       |
+| **[victoriaghoos.com](https://victoriaghoos.com)**          | Interactive 3D portfolio; Lighthouse score 25 → 78                                  | React, React Three Fiber, Vite        |
+| **[hikari-soma.com](https://hikari-soma.com)**              | Bilingual EN/JA production site for a Waseda University researcher                  | Astro, React, Sanity CMS              |
+| **Vanden Broele** (internship)                              | Multi-tenant OpenSearch document search replacing legacy SQL search                 | .NET 9, Vue 3, OpenSearch, Docker     |
+| **HowestPrime**                                             | Months-long project combining software and system architecture                      | C#, TypeScript, Terraform, Kubernetes |
 
-_This profile is regularly updated. Always learning, always growing._ ✨
+### Tech stack
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=cs,dotnet,py,ts,js,react,threejs,vue,astro,fastapi,postgres,docker,kubernetes,terraform,git" />
+</p>
+
+### Currently
+
+<img align="right" width="170" src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExZml1d2loNTNyMHZvZHdtcmg3M3ZnYW1panh3aTd0cGh0OHAyNzZoMyZlcD12MV9pbnRlcm5hbF9nZl9fYnlfaWQmY3Q9Zw/7NoNw4pMNTvgc/giphy.gif" alt="Cat with coffee">
+
+- Learning **Svelte** for my upcoming internship at DLC
+- Building a **Netlify-style PaaS** with my team (Software Engineering Project)
+- Improving **Yorimichi**, my scenic route engine
+- Studying **Japanese**
+- Usually found with coffee
+
+<br clear="right"/>
+<br/>
+
+<p align="center">
+  <img src="./assets/footer.svg" width="100%" alt="Thanks for stopping by" />
+</p>
