@@ -14,13 +14,20 @@
 
 ### Featured projects
 
-| Project                                                     | What                                                                                | Stack                                 |
-| ----------------------------------------------------------- | ----------------------------------------------------------------------------------- | ------------------------------------- |
-| **[Yorimichi](https://github.com/victoriaghoos/yorimichi)** | Scenic route engine with a custom A\* over ~20M graph nodes, hexagonal architecture | Python, FastAPI, PostGIS, OSMnx       |
-| **[victoriaghoos.com](https://victoriaghoos.com)**          | Interactive 3D portfolio; Lighthouse score 25 → 78                                  | React, React Three Fiber, Vite        |
-| **[hikari-soma.com](https://hikari-soma.com)**              | Bilingual EN/JA production site for a Waseda University researcher                  | Astro, React, Sanity CMS              |
-| **Vanden Broele** (internship)                              | Multi-tenant OpenSearch document search replacing legacy SQL search                 | .NET 9, Vue 3, OpenSearch, Docker     |
-| **HowestPrime**                                             | Months-long project combining software and system architecture                      | C#, TypeScript, Terraform, Kubernetes |
+<p align="center">
+  <a href="https://github.com/victoriaghoos/yorimichi"><img src="./assets/projects/yorimichi.svg" width="49%" alt="Yorimichi" /></a>
+  <a href="https://victoriaghoos.com"><img src="./assets/projects/portfolio.svg" width="49%" alt="victoriaghoos.com" /></a>
+</p>
+
+<p align="center">
+  <a href="https://hikari-soma.com"><img src="./assets/projects/hikari-soma.svg" width="49%" alt="hikari-soma.com" /></a>
+  <img src="./assets/projects/vanden-broele.svg" width="49%" alt="Vanden Broele internship" />
+</p>
+
+<p align="center">
+  <img src="./assets/projects/paas.svg" width="49%" alt="Netlify-style PaaS" />
+  <img src="./assets/projects/howestprime.svg" width="49%" alt="HowestPrime" />
+</p>
 
 ### Tech stack
 
