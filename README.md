@@ -18,21 +18,29 @@ Full stack software engineer in the final year of Applied Computer Science (Soft
 
 ### Projects
 
-**[Yorimichi](https://github.com/victoriaghoos/yorimichi)** — scenic route engine with a custom A\* over 20.5M graph nodes, hexagonal architecture<br>
+**[Yorimichi](https://github.com/victoriaghoos/yorimichi)** &nbsp;`personal` `ongoing`<br>
+Scenic route engine with a custom A\* over **20.5M graph nodes / 44.4M edges**, hexagonal architecture<br>
 <sub>Python · FastAPI · PostGIS · OSMnx</sub>
 
-**[victoriaghoos.com](https://victoriaghoos.com)** — interactive 3D portfolio; cold start from 30–60 s down to 437 ms<br>
+**Netlify-style PaaS** &nbsp;`team of 4` `bachelor thesis` `in progress`<br>
+Deployment platform built as a modular monolith. My focus: **routing and zero-downtime deploys**<br>
+<sub>C# · ASP.NET Core · Docker · Caddy</sub>
+
+**[victoriaghoos.com](https://victoriaghoos.com)** &nbsp;`personal` `live`<br>
+Interactive 3D portfolio; cold start from 30–60 s down to **437 ms**<br>
 <sub>React · React Three Fiber · Vite</sub>
 
-**[hikari-soma.com](https://hikari-soma.com)** — bilingual EN/JA production site for a Waseda University researcher<br>
+**[hikari-soma.com](https://hikari-soma.com)** &nbsp;`client work` `live`<br>
+Bilingual **EN/JA production site** for a Waseda University researcher<br>
 <sub>Astro · React · Sanity</sub>
 
-**Vanden Broele** (internship, 2025) — multi-tenant OpenSearch document search replacing legacy SQL search<br>
+**Vanden Broele** &nbsp;`internship` `2025`<br>
+Multi-tenant **OpenSearch** document search replacing legacy SQL search<br>
 <sub>.NET 9 · Vue 3 · OpenSearch · Docker</sub>
 
 ### Now
 
-Learning Svelte for my internship at DLC · Building a Netlify-style PaaS as my bachelor thesis project · Studying Japanese
+Learning Svelte for my internship at DLC · Writing my bachelor thesis on routing · Studying Japanese
 
 <p align="center">
   <img src="./assets/footer.svg" width="100%" alt="Thanks for stopping by" />
