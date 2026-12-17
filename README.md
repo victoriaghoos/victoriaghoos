@@ -30,13 +30,13 @@ Full stack: multi-tenant **OpenSearch** document search replacing legacy SQL sea
 Bilingual **EN/JA production site** for a Waseda University researcher<br>
 <sub>Astro · React · Sanity</sub>
 
-**[victoriaghoos.com](https://victoriaghoos.com)** &nbsp;`personal` `live`<br>
-Interactive 3D portfolio; cold start from 30–60 s down to **437 ms**<br>
-<sub>React · React Three Fiber · Vite</sub>
-
 **[Howestprime](https://github.com/victoriaghoos/howestprime)** &nbsp;`solo` `school` `completed`<br>
 Cinema ticketing platform: two **event-driven microservices** in hexagonal architecture, Azure infrastructure in **Terraform**<br>
 <sub>C# · .NET · TypeScript · Deno · PostgreSQL · MongoDB · LavinMQ · Azure · GitHub Actions</sub>
+
+**[victoriaghoos.com](https://victoriaghoos.com)** &nbsp;`personal` `live`<br>
+Interactive 3D portfolio; cold start from 30–60 s down to **437 ms**<br>
+<sub>React · React Three Fiber · Vite</sub>
 
 **Netlify-style PaaS** &nbsp;`team of 4` `bachelor thesis` `in progress`<br>
 Deployment platform built as a modular monolith. My focus: **routing and zero-downtime deploys**<br>
