@@ -34,6 +34,10 @@ Interactive 3D portfolio; cold start from 30–60 s down to **437 ms**<br>
 Bilingual **EN/JA production site** for a Waseda University researcher<br>
 <sub>Astro · React · Sanity</sub>
 
+**[Howestprime](https://github.com/victoriaghoos/howestprime)** &nbsp;`solo` `school` `completed`<br>
+Cinema ticketing platform: two **event-driven microservices** in hexagonal architecture, Azure infrastructure in **Terraform**<br>
+<sub>C# · .NET · TypeScript · Deno · PostgreSQL · MongoDB · LavinMQ · Azure · GitHub Actions</sub>
+
 **Vanden Broele** &nbsp;`internship` `2025`<br>
 Multi-tenant **OpenSearch** document search replacing legacy SQL search<br>
 <sub>.NET 9 · Vue 3 · OpenSearch · Docker</sub>
